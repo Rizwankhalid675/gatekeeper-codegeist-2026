@@ -10,7 +10,7 @@ Built for **Codegeist 2026** · Category: **Apps for Software Teams** · Bonus: 
 refused the transition, with the reason recorded; the gate held it again; a human finally
 executed it. Four receipts, sha256-chained, verified.*
 
-**Install link:** _added at submission_ · **Demo video:** _added at submission_ · **Limits:** [what doesn't work yet](#honest-limits)
+**[Install link](#links)** · **[Demo video](https://youtu.be/YB1PuCrZD2M)** · **Limits:** [what doesn't work yet](#honest-limits)
 
 **New & Existing (rules §4).** Gatekeeper was **newly created** by the entrant during the
 submission period, on Forge, with a Forge manifest and six Forge modules. The architecture
