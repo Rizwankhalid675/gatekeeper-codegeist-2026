@@ -1,5 +1,8 @@
 # Demo video — Codegeist 2026
 
+> **Replaced on 17 Dec.** The submitted video is now a screen recording:
+> https://youtu.be/YB1PuCrZD2M. This file describes the earlier stills cut.
+
 Two of the five judging criteria (Presentation, and much of Design) are scored off
 this video rather than the code. It gets its own build time.
 

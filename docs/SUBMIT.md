@@ -11,7 +11,7 @@ still be changed.
 | Bonus prize | Best Agents — Rovo/Assignable agents |
 | Install link | in the story (Devpost caps the links field at 255 chars; the Forge link is 1454) |
 | Repo | <https://github.com/Rizwankhalid675/gatekeeper-codegeist-2026> |
-| Video | <https://youtu.be/f8kXQ7paOkg> (4:38, public) |
+| Video | <https://youtu.be/YB1PuCrZD2M> (2:38, public, screen recording) |
 | App ID | `56faff4b-563a-4ab7-afcc-b0faba765e7d` |
 
 **The bonus prize is single-select.** The plan named two (Best Agents and Best
@@ -63,6 +63,11 @@ the exact failure that sank the AWS entry. Chase the other three bonuses:
 ---
 
 ## 1. ~~Upload the video to YouTube~~ — DONE
+
+**Replaced on 17 Dec** with a screen recording of the app running:
+https://youtu.be/YB1PuCrZD2M (2:38, public). The organiser asked for footage of
+the app working. The rest of sections 1 and 1b is about the first, stills-based
+upload.
 
 Published **public** at https://youtu.be/f8kXQ7paOkg on 19 Nov, on the channel created that day
 (`UC00EhiKqlhqH0CUcSkXFb6w`). Title, description and all 17 chapter marks are
